@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large generated data files (can be recreated via generator)
+sales.csv
+sales.parquet
+products_ref.csv
+data/*.csv
+data/*.parquet
+
+# Unrelated local coursework folder
+GestionEtudiants/
+
+# OS specific
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
